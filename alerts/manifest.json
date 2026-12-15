@@ -1,0 +1,10 @@
+{
+ "manifest_version":3,"name":"Callisto Lens Monitor","version":"1.0.0",
+ "description":"Monitor de liquidez de pares Solana escolhidos no Callisto Lens.",
+ "permissions":["alarms","storage","notifications"],
+ "host_permissions":["https://api.dexscreener.com/*"],
+ "background":{"service_worker":"worker.js"},
+ "action":{"default_popup":"popup.html"},
+ "icons":{"128":"moon.png"},
+ "content_scripts":[{"matches":["https://exitcheck-solana.goodlymyna17.chatgpt.site/*"],"js":["bridge.js"]}]
+}
