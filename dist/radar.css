@@ -1,0 +1,53 @@
+#radar{margin-top:22px;padding:0;overflow:hidden}
+#radar .spread,#intel .spread,#desk .spread{flex-wrap:wrap}
+#radar>div:not(#list){padding:15px 21px}
+#radar .spread h2,#intel h2{font-size:22px}
+#radar .tools{display:flex;flex-wrap:wrap;gap:7px;align-items:center;border-block:1px solid #dae6e3;background:#fbfcfc}
+#radar .tools input{background:white;flex:1 1 240px}
+#radar .tools button,#radar .tools select,#desk button,#intel button{font-size:13px;padding:10px 12px}
+#radar button.on,#desk button.on,#intel button.on{background:#125d51;color:white}
+#list{max-height:418px;overflow:auto;scrollbar-width:thin}
+.coin{display:grid;grid-template-columns:30px 1.4fr 1fr .75fr 1fr 1fr .7fr;align-items:center;gap:9px;padding:11px 21px;width:100%;border:0;border-bottom:1px solid #e6eeec;border-radius:0;text-align:right;font-variant-numeric:tabular-nums;font-weight:500;line-height:1.3}
+.coin span{min-width:0;overflow-wrap:anywhere}
+.coin .title,.coin>span:first-child{text-align:left}
+.coin .title{display:flex;align-items:center;gap:9px}
+.coin .title img,.round{width:30px;height:30px;border-radius:50%;background:#e5f2ed}
+.round{display:grid;place-items:center;flex-shrink:0;color:#176854}
+.coin small{display:block;color:#576e72;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;max-width:150px}
+.coin:hover,.coin.picked{background:#edf9f4}
+.coin.hd{position:sticky;top:0;color:#52676b;background:#edf3f2;font-size:12px;font-weight:600;z-index:1}
+.coin svg{width:100%;max-height:35px}
+.up{color:#067357}.down{color:#b83e29}
+#desk{padding:0!important;background:#f5faf8}
+#desk:not(:empty){padding:18px 21px!important;border-top:1px solid #d4e5df}
+#desk p,#intel p,#radar p{font-size:13px;margin:5px 0}
+#desk h3{margin:0;overflow-wrap:anywhere}
+#desk .row{flex-wrap:wrap}
+#desk a,#intel a{color:#126556}
+#intel{margin:17px 0;overflow-wrap:anywhere}
+#intel .block{padding:16px 0 8px;border-top:1px solid #dae6e3;margin-top:17px}
+#intel h3{font-size:17px;margin:0 0 8px}
+#intel details summary{font-size:15px;color:#125c50;line-height:1.5}
+#intel .entry{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:9px;padding:10px 0;border-bottom:1px solid #e4eeeb;font-size:14px;align-items:center}
+#intel .entry>*+*{text-align:right}
+#intel .entry:first-child{font-size:12px;color:#576a68}
+#intel small{display:block;font-size:12px;color:#607776}
+#intel .warn,#desk .warn{padding:10px;background:#fff2da;border-radius:9px;color:#843b0c;margin:8px 0}
+#intel textarea{font:14px Arial;width:100%;max-width:100%;padding:12px;border:1px solid #bcd1cb;border-radius:10px;resize:vertical}
+#intel button{margin-top:5px}
+#intel .lgraph{display:flex;gap:2px;height:48px;align-items:end;margin:12px 0}
+#intel .lgraph i{background:#339785;flex:1;max-width:60px;border-radius:4px 4px 0 0}
+#radar .caption{color:#566b69;font-size:12px;font-weight:400}
+#findToken{padding:9px 10px;font-size:13px;border:1px solid #accfc5;background:#edf7f4;color:#155649;margin-top:10px}
+#lookup{scroll-margin-top:12px}
+#desk,#intel,#radar{scroll-margin-top:12px}
+@media(max-width:800px){.coin{grid-template-columns:22px 1.25fr 1fr .7fr .9fr;font-size:13px;padding:10px 12px;gap:6px}.coin>:nth-child(n+6){display:none}.coin .title img,.round{width:22px;height:22px}.coin .title{gap:5px}.coin small{max-width:90px}#radar>div:not(#list){padding:12px}#intel .entry{font-size:12px}.coin.hd{font-size:11px}#list{max-height:320px}}
+@media(max-width:470px){.coin{grid-template-columns:18px 1.1fr 1fr .8fr}.coin>:nth-child(5){display:none}.coin small{max-width:70px}.coin .title img,.round{display:none}#intel{padding:15px}#radar .tools button{font-size:12px;padding:8px}#radar .spread h2{font-size:19px}}
+#radar .coin.hd>span:nth-child(2){text-align:left}
+#radar .coin .title>span{overflow:hidden}
+#radar .coin .title b{display:block;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+#radar .coin .title small{max-width:100%}
+@media(max-width:850px){#radar .tools{display:grid;grid-template-columns:1fr 1fr auto}#lookup{grid-column:1/3}#globalTab{grid-column:1/2}#solTab{grid-column:2/4}}
+#radar .tools button:focus-visible,#radar .coin:focus-visible{outline:2px solid #156653;outline-offset:-3px}
+#jump{margin-bottom:14px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}#jump button{color:#0f6757;font-size:13px}
+#intel .entry div{min-width:0}

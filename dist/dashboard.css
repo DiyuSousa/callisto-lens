@@ -1,0 +1,239 @@
+[hidden]{display:none!important}
+#tabsNav button:last-child:before{display:none}
+nav #tabsNav button,#tabsNav #navWallet,nav #tabsNav button:last-child{background:none;color:#aeb8cf;letter-spacing:0}
+nav #tabsNav button[aria-current=page]{background:#2a2446;color:#d9ceff;box-shadow:inset 0 0 0 1px #73669860}
+#homeView #portfolio{margin-top:12px;padding:0;overflow:hidden;background:#101523;border-color:#343950}
+#portfolio #wForm{margin:25px 0 22px;gap:8px}
+#portfolio #wForm #wKey{flex:1;min-width:160px;padding:15px;background:#0b0e1cc9}
+#portfolio #wRead,#portfolio #wDemo{padding:13px;min-height:50px}
+#portfolio #wDemo{background:#27233f;color:#e3dafe;border-color:#585073}
+#portfolio #wDemo:hover{background:#403360}
+#portfolio #wRead:hover{background:#d6cbff}
+#portfolio .cg-signature{display:inline-flex;align-items:center;gap:11px;font-size:13px;text-decoration:none;color:#c1c9df}
+#portfolio .cg-signature img{width:144px;height:auto}
+#portfolio #privacy{border-top:1px solid #2d3349;margin:0;padding:12px 4%;background:#101525}
+#privacy summary{font-size:13px!important;color:#b3bfd8!important;text-decoration:none!important}
+#privacy summary:before{content:'+ ';color:var(--iris)}
+#privacy[open] summary:before{content:'− '}
+#savedBar:not(:empty),#wStatus:not(:empty){display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:12px 4%;margin:0}
+#savedBar button{padding:7px 11px;font-size:13px}
+#savedBar .remove{margin-left:-6px;margin-right:6px}
+#savedBar .fav{color:#d3c2ff}
+#startGuide{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:20px 0 40px}
+#startGuide>div{padding:19px 22px;border-top:1px solid #414563;background:linear-gradient(#16192d85,transparent);border-radius:14px}
+#startGuide span{color:#9be6d6;font:13px ui-monospace,monospace;float:right}
+#startGuide h3{margin:0 0 8px;font-size:17px;font-weight:580}
+#startGuide p,#alertsView p{font-size:15px;color:#acb7ce}
+#alertsView,#marketsView{margin-top:18px}
+#alertsView p{margin:10px 0 18px}
+#alertsView .issue{display:flex;width:100%;text-align:left;margin-bottom:10px;padding:16px;gap:13px;flex-wrap:wrap;overflow-wrap:anywhere}
+.issue span{font-weight:400;color:#d2daee}
+.issue.level0 b,.issue.level1 b{color:#ffb7a3}
+.issue.level2 b{color:#edcf92}
+.issue.level3 b{color:var(--mint)}
+#wContent:not(:empty){padding:0 3% 28px}
+#wContent>.wbar{margin:12px 0}
+.diagnosis{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;background:linear-gradient(120deg,#19263a,#161d33 50%,#241f3f);border:1px solid #3c4360;padding:clamp(14px,2.4vw,32px);border-radius:18px;margin:16px 0;font-variant-numeric:tabular-nums}
+.proceeds{font-size:clamp(28px,4vw,50px);color:#8bf3d9;letter-spacing:-.045em;font-weight:630;line-height:1.2;margin:6px 0}
+.answer p{color:#dde4f6;font-size:16px}
+.scoreBlock{display:flex;align-items:center;gap:14px}
+.scoreBlock b{font-size:18px}
+.meter{display:grid;place-items:center;background:radial-gradient(circle,#1c2139 59%,transparent 60%),conic-gradient(#c4aeff var(--arc),#393b59 0);width:96px;aspect-ratio:1;border-radius:50%;font-weight:600;font-size:28px;flex-shrink:0}
+.facts,.highlights{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.facts{padding:16px 0;border-block:1px solid #ffffff1c;align-items:flex-start}
+.facts>div{flex:1;min-width:135px}
+.facts b{font-size:20px;letter-spacing:-.02em}
+.highlights p{flex-basis:100%}
+#portfolio .highlights .warnLink{font-size:15px;color:#ffd3a1;background:none;text-align:left;border:0;padding:0;text-decoration:underline;text-underline-offset:4px}
+#portfolio .hx{margin:10px 0;padding:8px 14px;background:#181e2f;border-radius:10px}
+#portfolio .hx summary{text-decoration:none}
+.hx summary:before{content:'+ ';color:#9f8cef}
+.hx[open] summary:before{content:'− '}
+.hx button{margin:10px 0}
+.positions{max-height:385px;overflow:auto;border-radius:12px;margin-top:18px}
+#portfolio .posrow{width:100%;display:grid;grid-template-columns:1.2fr 1fr 1fr .85fr .55fr;align-items:center;text-align:right;font-variant-numeric:tabular-nums;font-size:15px;padding:13px 15px;border-radius:0;border:0;border-bottom:1px solid #293049;gap:7px}
+#portfolio .posrow span:first-child{text-align:left}
+#portfolio .posrow span:last-child{color:var(--iris)}
+#portfolio .captions{position:sticky;top:0;background:#222941;color:#c6d2e8;font-size:13px}
+.detailTitle{padding-top:22px}
+#wDetail{scroll-margin:12px}
+.loader{display:flex;gap:12px;align-items:center}
+.loader i{height:4px;flex:1;background:linear-gradient(90deg,#343855,#b59bf8,#81ebcb,#343855);background-size:200%;animation:sweep 2s linear infinite;border-radius:9px}
+@keyframes sweep{to{background-position:200%}}
+@media(prefers-reduced-motion:reduce){.loader i{animation:none}}
+#favDialog input{padding:11px;margin:14px 0;width:100%}
+#favDialog p{color:#c5d2e6}
+#favDialog #favSave{color:var(--mint)}
+@media(max-width:1050px){#portfolio #wForm #wKey{flex:1 0 100%}#portfolio #wRead,#portfolio #wDemo{flex:1;min-height:43px}}
+@media(max-width:800px){#startGuide{gap:7px}#startGuide>div{padding:16px 12px}#startGuide span{display:none}#startGuide p{font-size:14px}.scoreBlock{flex-direction:column;gap:5px;text-align:center}.meter{width:78px;font-size:24px}.scoreBlock small{max-width:120px}.facts>div{min-width:108px}}
+@media(max-width:620px){#portfolio #wForm{margin:17px 0 16px}
+ #portfolio .cg-signature{font-size:12px;gap:6px}#portfolio .cg-signature img{width:123px}
+ #startGuide{grid-template-columns:1fr;margin-top:13px}#startGuide>div{padding:12px 16px}#startGuide h3{font-size:16px;margin-bottom:5px}#startGuide span{display:block}
+ #portfolio .posrow{font-size:12px;gap:4px;padding:10px 4px;grid-template-columns:1.05fr 1fr 1fr .9fr .6fr}
+ #portfolio .posrow small{font-size:10px}#portfolio .captions{font-size:11px}
+ .diagnosis{display:block}.answer p{font-size:15px}.scoreBlock{flex-direction:row;text-align:left;gap:12px;margin:14px 0}.scoreBlock small{max-width:none}.meter{width:64px;font-size:21px}
+ .facts{gap:9px;margin-bottom:12px}.facts b{font-size:16px}.facts>div:last-child{flex-basis:100%}
+ #portfolio .facts small{font-size:12px}#portfolio .highlights .warnLink{font-size:14px;line-height:1.5}
+ #portfolio .hx{padding:5px 10px}
+ #tabsNav button,#tabsNav button:last-child{font-size:12px;padding:6px 2px}
+ #portfolio #wForm #wKey{font-size:16px}
+}
+#portfolio #wDetail{margin-top:16px;scroll-margin-top:96px}#portfolio .positions{max-height:545px;overflow:auto}#portfolio .positions .captions{position:sticky;top:0;background:#16192b;z-index:1}#portfolio .posrow span{overflow-wrap:anywhere}#portfolio .facts>div:only-child{flex:1}
+@media(max-width:620px){#portfolio .facts>div:nth-child(2):last-child{flex-basis:42%}#portfolio .posrow{grid-template-columns:1.1fr 1.2fr 1.2fr 1fr .6fr}}
+#homeView #portfolio,#alertsView,#scanView header,#marketsView{margin-top:16px}
+#scanView header{display:block;margin-bottom:20px}
+#alertsView>.heroGrid,#scanView .heroGrid{border-radius:24px;overflow:hidden;border:1px solid #373651;color:white}
+#alertsView>.heroGrid{margin-bottom:18px}
+#alertsView .pitch p{margin:0;color:#c4cae0}
+.heroGrid{min-height:275px;align-items:center}
+.heroGrid .satellite{align-self:stretch}
+.heroAction{min-width:0;padding:24px 30px 24px 20px;position:relative;z-index:1}
+.heroAction b{font-size:17px;font-weight:600;letter-spacing:-.4px}
+#portfolio .heroAction #wForm{margin:12px 0 0}
+#portfolio .heroAction #wKey{flex:1 0 100%}
+#portfolio .heroAction #wForm button{flex:1;padding:10px 6px;min-height:46px}
+#portfolio #savedBar:not(:empty){padding:13px 0 0}
+#portfolio #privacy{padding:10px 3%}
+#portfolio #privacy summary{border:none;padding:5px 0;display:block}
+#portfolio #wContent>.wbar{margin:8px 0}
+#portfolio #wContent{border-top:1px solid #333852}
+#navDepth{margin:12px 0 0 6px;min-height:44px}
+#alertSummary{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#alertSummary div{display:grid;gap:6px;text-align:center;flex:1}
+#alertSummary strong{font-size:34px;color:#d2c6ff;font-weight:550}
+#alertSummary small{color:#c2cbe0;font-size:14px}
+#alertsView #alertSummary p{width:100%;margin:0}
+#alertSummary button{background:#bba8ff;color:#16112c}
+#alertsView .hx{margin:16px 0}
+.heroAction .tabs{margin-top:14px;display:grid;grid-template-columns:1fr 1fr}
+.heroAction .tabs button{white-space:normal;padding:12px 4px}
+.heroAction .tabs #demo{grid-column:1/-1}
+.walletTabs{display:flex;gap:22px;border-bottom:1px solid #333852;margin:10px 0 18px}
+#portfolio .walletTabs button{border:none;border-radius:0;background:none;color:#acb7ce;padding:12px 3px}
+#portfolio .walletTabs button[aria-pressed=true]{color:#d6caff;box-shadow:inset 0 -2px #bca6ff}
+#portfolio .highlights>button:not(.warnLink){margin:10px 10px 0 0}
+#portfolio .highlights>button:nth-last-child(2):not(.warnLink){background:#bba8ff;color:#16112c}
+#portfolio .assetPane h3{margin-top:0}
+@media(max-width:1080px){#portfolio .pitch .cg-signature{align-items:flex-start;gap:5px}#navDepth{min-height:38px;margin-left:4px;padding:10px 8px;font-size:13px}}
+@media(max-width:800px){.heroGrid{min-height:0}.heroAction{padding:17px 19px 20px;border-top:1px solid #373851}.heroGrid .satellite{align-self:auto}#alertsView>.heroGrid,#scanView .heroGrid{border-radius:19px}#portfolio .pitch .cg-signature img{width:138px}#portfolio .walletTabs{justify-content:space-around;gap:2px}#navDepth{margin-top:8px}.heroAction .tabs{margin-top:8px}#portfolio .heroAction #wForm button{font-size:13px}#alertSummary small{font-size:12px}}
+@media(max-width:370px){.heroGrid .pitch h1{font-size:28px}.heroAction{padding:14px}.heroGrid .satellite{right:0;width:33%}#portfolio .heroAction #wForm button{font-size:12px}}
+
+#portfolio .heroAction #wForm #wKey{flex:1 0 100%;width:100%}
+#portfolio .historyPane h3{font-size:16px;margin:8px 0}
+#portfolio .wbar>b{font-size:14px;font-weight:500;color:#c2cbe0}
+#portfolio .wbar{justify-content:space-between}
+.walletTabs{scroll-margin-top:14px}
+@media(max-width:800px){#portfolio .pitch .cg-signature{font-size:13px}#portfolio .wbar>b{font-size:13px;flex:1;min-width:130px}}
+#portfolio #startGuide{padding:14px 3%;margin:0;border-top:1px solid #343950;gap:10px}
+#portfolio #startGuide button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:16px;border:1px solid #393c58;background:#191d32;gap:7px;border-radius:14px}
+#portfolio #startGuide button:hover,#portfolio #startGuide button:active{background:#252441;border-color:#9586df}
+#startGuide b{font-size:16px;color:#f4f3ff}
+#startGuide small{font-size:14px;font-weight:400;line-height:1.45;color:#b9c2d8}
+#startGuide em{margin-top:auto;line-height:1.4;font-style:normal;font-size:13px;color:#a4eadc}
+@media(max-width:620px){#portfolio #startGuide{gap:6px}#portfolio #startGuide button{display:grid;grid-template-columns:1fr auto;align-items:center;padding:12px;gap:4px}#startGuide small{grid-column:1/-1}#startGuide em{grid-column:2;grid-row:1;align-self:center;margin:0;font-size:11px}#startGuide b{font-size:14px}}
+@media(max-width:360px){#portfolio #startGuide button{display:flex}}
+#onlineStatus{padding:12px 16px;color:#ffdab0;background:#302333;border-radius:12px}
+#portfolio.hasReport .heroGrid{min-height:180px}
+#portfolio.hasReport .pitch{padding-top:16px;padding-bottom:16px}
+#portfolio.hasReport .pitch h1{font-size:32px;margin:9px 0}
+#portfolio.hasReport .pitch p,#portfolio.hasReport #wDemo,#portfolio.hasReport #startGuide small{display:none}
+#portfolio.hasReport .lunar{max-width:150px;left:15%}
+#portfolio.hasReport .heroAction{padding-block:14px}
+#portfolio.hasReport #startGuide button{padding:10px 13px;gap:2px}
+#portfolio.hasReport #startGuide b{font-size:14px}
+#portfolio .driver{width:100%;padding:12px 0;border-block:1px solid #363b54;line-height:1.6}
+#portfolio .driver button{margin:4px 10px;color:#b4f5dd}
+#portfolio .optIn{display:flex;gap:10px;align-items:center;line-height:1.55;cursor:pointer}
+.optIn input{width:20px;height:20px;accent-color:#b9a6ff;flex-shrink:0}
+.trend{height:90px;display:flex;gap:4px;align-items:end;border-bottom:1px solid #4b536e;margin-top:18px}
+.trend i{background:linear-gradient(#89ead3,#8375ef);border-radius:4px 4px 0 0;flex:1;max-width:36px}
+#methodLink{display:inline-block;margin:0 0 12px}
+@media(max-width:850px){
+ body{padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+ html{scroll-padding-bottom:90px}
+ nav #tabsNav{position:fixed;bottom:0;left:0;z-index:90;display:grid;grid-template-columns:repeat(4,1fr);background:#101324fa;border-top:1px solid #363952;padding:5px 5px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -8px 28px #05071444;width:100%;box-sizing:border-box}
+ nav #tabsNav button,nav #tabsNav button:last-child{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:11px;padding:6px 0;min-height:52px;letter-spacing:0}
+ nav #tabsNav button:after{order:-1;display:block;content:'';width:20px;height:20px;background:currentColor;mask:var(--icon) center/contain no-repeat;-webkit-mask:var(--icon) center/contain no-repeat}
+ #navWallet{--icon:url(wallet.svg)}#navAlerts{--icon:url(alerts.svg)}#navWorld{--icon:url(markets.svg)}#navSol{--icon:url(scan.svg)}
+ #portfolio.hasReport .heroGrid .pitch h1{font-size:25px;margin-bottom:0}
+ #portfolio.hasReport .satellite{height:95px;right:4%}
+ #portfolio.hasReport .lunar{max-width:84px}
+ #portfolio.hasReport #startGuide{grid-template-columns:repeat(3,1fr);gap:5px;padding:8px}
+ #portfolio.hasReport #startGuide button{display:flex;align-items:flex-start;justify-content:center;padding:9px 6px}
+ #portfolio.hasReport #startGuide b{font-size:12px}
+ #portfolio.hasReport #startGuide em{font-size:11px;align-self:flex-start;margin-top:auto}
+ #portfolio .highlights{gap:8px}
+ #portfolio .highlights>button:not(.warnLink){font-size:12px;margin:4px 0;padding:10px 8px}
+ footer{font-size:12px;padding:16px 0}footer .lens-foot{gap:10px;font-size:12px}
+}
+#toExchange{display:none!important}
+@media(max-width:620px){
+ #portfolio .positions .captions{display:none}
+ #portfolio button.posrow{grid-template-columns:minmax(0,1fr) minmax(0,1fr);text-align:left;gap:10px 14px;padding:16px;font-size:15px;margin:6px 0;border-radius:13px}
+ #portfolio button.posrow span:first-child{grid-column:1/-1;display:flex;gap:7px;flex-wrap:wrap;align-items:center;font-size:17px}
+ #portfolio button.posrow small{font-size:11px}
+ #portfolio button.posrow span:not(:first-child):before{content:attr(data-label);display:block;color:#b4bed6;font-size:12px;font-weight:400;margin-bottom:4px}
+}
+
+/* Callisto Lens 2.0 */
+#portfolio .diagnosis{background:radial-gradient(ellipse at 91% 0,#3c326646,transparent 54%),linear-gradient(130deg,#172438,#15192d 62%,#19192f);border-color:#414763;border-radius:22px}
+#portfolio .meter{width:102px;position:relative;background:radial-gradient(circle,#1d2139 61%,transparent 62%),conic-gradient(var(--tone) var(--arc),#3d415e 0);color:var(--tone)}
+#portfolio .meter div{display:flex;flex-direction:column;align-items:center;line-height:1.05}
+#portfolio .meter strong{font-size:31px;letter-spacing:-1px;color:#fff}
+#portfolio .meter span{font-size:12px;color:#bdc4db;margin-top:3px}
+#portfolio .tier{display:block;color:#d6cdfc;font-size:15px;font-weight:500}
+#portfolio .scoreBlock b{letter-spacing:-.035em;font-size:20px}
+#portfolio .insight{grid-column:1/-1;border-radius:14px;background:#0c102366;padding:15px 18px;border:1px solid #abb5e822;overflow-wrap:anywhere}
+#portfolio .insight b{color:#a0eadb;font-size:14px}
+#portfolio .insight p{margin:5px 0;color:#e8eaff;line-height:1.48;font-size:15px}
+#portfolio .insight .wwarn{color:#ffcf98}
+#portfolio .impactLink{background:none;border:none;padding:5px 0;color:#ccc0ff;font-size:14px}
+#portfolio .facts{border-top:0;padding-top:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+#portfolio .facts>div{min-width:0;overflow-wrap:anywhere}
+#portfolio .chart20{background:#11162a;border:1px solid #333b59;border-radius:17px;padding:16px;margin-block:16px}
+#portfolio .chartSelect{display:flex;gap:4px;margin-bottom:15px;flex-wrap:wrap}
+#portfolio .chartSelect button{font-size:13px;padding:9px;background:none;border:0;color:#b9c3de}
+#portfolio .chartSelect button[aria-pressed=true]{background:#383455;color:#eeeaff}
+#portfolio .bars20{display:flex;align-items:end;gap:2px;height:140px;margin:14px 0 6px;background:repeating-linear-gradient(to top,#454b694a 0 1px,transparent 1px 25%);justify-content:space-around}
+#portfolio .bars20 button{display:flex;align-items:end;height:100%;max-width:44px;flex:1;padding:0;border:0;background:none;min-width:0}
+#portfolio .bars20 i{width:100%;border-radius:5px 5px 0 0;background:linear-gradient(#95efd6,#8074da)}
+#portfolio .bars20 button:is(:hover,:focus) i{background:#d9cdff}
+#phantomBox:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+#portfolio #phantomBtn{font-size:14px;color:#d1c4ff;padding:9px 12px;border:1px solid #aa9bea55;background:#201f39}
+.watchPanel{margin:16px 0;padding:20px;border:1px solid #393f62;background:#14192d;border-radius:19px}
+@media(max-width:640px){
+ #portfolio .meter{width:76px}
+ #portfolio .meter strong{font-size:25px}
+ #portfolio .meter span{font-size:11px}
+ #portfolio .insight{padding:12px 14px;margin-bottom:16px}
+ #portfolio .facts{grid-template-columns:1fr 1fr;gap:14px 9px}
+ #portfolio .facts>div:last-child:nth-child(odd){grid-column:1/-1}
+ #portfolio .chart20{padding:10px}
+ #portfolio .chartSelect button{font-size:12px;padding:8px 5px}
+}
+#portfolio .releaseBar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 4%;border-top:1px solid #343951;background:#111526}
+#portfolio .releaseBar b{font-size:11px;letter-spacing:.1em;color:#bed0dd}
+#portfolio .releaseBar span{color:#9fead7;letter-spacing:.04em}
+#portfolio .releaseBar a{font-size:13px;color:#c7baff;font-weight:600;padding:7px 0;text-decoration:none}
+#portfolio #phantomNote{flex:1;min-width:100px;font-size:12px;line-height:1.45}
+nav #connectWallet{background:#bfafff;color:#151129;border:1px solid #cdbfff;font-weight:650;display:inline-flex;align-items:center;gap:7px;white-space:nowrap;min-height:38px;padding-inline:13px}
+nav #connectWallet:before{content:'';background:currentColor;mask:url(wallet.svg) center/contain no-repeat;-webkit-mask:url(wallet.svg) center/contain no-repeat;width:17px;height:17px}
+nav #connectWallet.linked{background:#193838;color:#a5f4de;border-color:#447970}
+nav #connectWallet:hover{filter:brightness(1.08)}
+#connectDialog{width:min(92vw,410px);background:radial-gradient(ellipse at top left,#2b2850,transparent 58%),#101422;color:#f4f3ff;border:1px solid #484764;padding:23px}
+#connectDialog h2{font-size:25px;letter-spacing:-.04em;margin:18px 0 6px}
+#connectDialog p{font-size:14px;line-height:1.5;color:#bec7de;overflow-wrap:anywhere;margin:9px 0 18px}
+#connectDialog button{background:#1d2237;border:1px solid #393f5b;color:#ecebff;font-size:15px}
+#connectDialog button:hover{border-color:#aa94ff}
+#connectDialog #connectClose{padding:8px 12px;font-size:13px}
+#providerList button,#connectedBox button{width:100%;padding:16px;margin-bottom:8px}
+#providerList button{display:flex;align-items:center;justify-content:space-between}
+#providerList small{color:#c6b7ff}
+#providerList .found small{color:#90ebcf}
+#connectDialog #connectStatus{color:#ffdaa4}
+#connectDialog #connectStatus:empty{display:none}
+#connectDialog #manualWallet{width:100%;color:#c7baff;background:transparent;border:0;margin-top:6px}
+@media(max-width:1220px){nav .tag{display:none}nav .row{gap:6px}nav #tabsNav button{padding-inline:7px}nav{flex-wrap:wrap;height:auto;padding-block:12px}}
+@media(max-width:850px){nav{gap:6px}nav .row:last-child{margin-left:auto}nav #connectWallet{font-size:13px;padding:9px;gap:5px}nav #help{font-size:0;padding:0;width:32px;height:36px}nav #help:after{content:'?';font-size:16px}nav #lang{min-height:36px}nav strong{font-size:12px;letter-spacing:1px}nav strong span{letter-spacing:1px}}
+@media(max-width:480px){nav strong,nav strong span{display:block}nav strong{line-height:1.2}nav #connectWallet{font-size:12px;padding-inline:8px}nav .row{gap:5px}}
+@media(max-width:370px){nav #connectWallet:before{display:none}nav .mark{width:27px;height:27px}nav #connectWallet{font-size:11px}nav strong{font-size:10px}}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Callisto Lens · Demonstração</title>
+<style>
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at top right,#232241,transparent 68%),#090c16;color:#f2f2ff;font:16px/1.5 system-ui;margin:0;min-height:100vh}main{width:min(96%,1040px);margin:auto;padding:4vh 0}header,nav,.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{font-weight:700;letter-spacing:.16em}header img{width:36px}h1{letter-spacing:-.04em;font-size:clamp(23px,4vw,36px);margin:24px 0 4px}p{color:#c0c4d9;margin:0 0 16px}video,#scene{width:100%;display:block;border-radius:14px;border:1px solid #383b55;background:#101322;aspect-ratio:8/5}a,button{font:600 14px system-ui;text-decoration:none;border:1px solid #454861;background:#191d31;color:#f2f2ff;border-radius:12px;padding:13px 16px;cursor:pointer}nav,.controls{margin:16px 0}nav button{background:#beafff;color:#121025;border:0}button:disabled{opacity:.5}span{color:#a5f5db} [hidden]{display:none!important}@media(max-width:560px){main{width:100%}header,h1,p,nav,.controls{padding-inline:14px}video,#scene{border-radius:0}nav{gap:8px}a,button{padding:12px}} 
+</style>
+<main>
+<header><img src="lens.svg" alt="">CALLISTO LENS</header>
+<h1>Demonstração do aplicativo</h1>
+<p>1 min 11 s · Texto em inglês · Sem áudio</p>
+<video id="movie" playsinline controls preload="metadata" poster="demo/frame0.jpg" src="demo/Callisto-Lens.mp4"></video>
+<section id="gallery" hidden><a id="zoom" href="demo/frame0.jpg" style="display:block;padding:0;border:none"><img id="scene" src="demo/frame0.jpg" alt="Cena da demonstração"></a>
+<div class="controls"><button id="prev">Anterior</button><span id="count" aria-live="polite"></span><button id="next">Próxima</button></div><p>Toque na imagem para ampliar.</p></section>
+<nav><button id="toggle">Ver quadro a quadro</button><a href="demo/Callisto-Lens.mp4" download>Baixar MP4</a><a href="./">Abrir aplicativo</a></nav>
+<p id="hint">No celular, gire a tela para ver mais detalhes.</p>
+</main>
+<script>
+const el=id=>document.getElementById(id),v=el('movie')
+let i=0
+function draw(){
+ el('scene').src=el('zoom').href='demo/frame'+i+'.jpg'
+ el('count').textContent=(i+1)+' / 9'
+ el('prev').disabled=i===0;el('next').disabled=i===8
+}
+function change(slides){
+ if(slides){v.pause();i=Math.min(8,Math.floor((v.currentTime||0)/8));draw()}
+ v.hidden=slides;el('gallery').hidden=!slides
+ el('toggle').textContent=slides?'Ver vídeo':'Ver quadro a quadro'
+}
+el('toggle').onclick=()=>change(!v.hidden)
+el('prev').onclick=()=>{if(i>0)i--;draw()}
+el('next').onclick=()=>{if(i<8)i++;draw()}
+function fallback(){change(true);el('hint').textContent='O vídeo não carregou neste navegador. As nove cenas estão disponíveis acima.'}
+v.addEventListener('error',fallback)
+if(v.error)fallback()
+</script></html>

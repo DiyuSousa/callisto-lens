@@ -1,0 +1,241 @@
+/* Callisto · wallet workspace */
+[hidden]{display:none!important}
+:root{--line:#a0aace24;--lav:#c5b5ff;--soft:#bbc4da}
+body{font-variant-numeric:tabular-nums}
+nav{border:0}
+nav button,button,select,input{border-radius:12px}
+nav #connectWallet{min-height:42px}
+nav #tabsNav button{border:0;white-space:nowrap}
+#portfolio{background:none;border:0;border-radius:0;box-shadow:none;overflow:visible}
+#portfolio .heroGrid,#scanView .heroGrid,#alertsView>.heroGrid,#heroGrid{overflow:hidden;border:1px solid var(--line);border-radius:22px}
+#portfolio .heroGrid{min-height:358px;grid-template-columns:34% 25% 41%;background:radial-gradient(ellipse at 43% 95%,#403265 0,transparent 50%),radial-gradient(ellipse at 90% 0,#222641 0,transparent 61%),linear-gradient(110deg,#181c32,#101328 60%,#13182d)}
+#portfolio .pitch{padding:40px 0 40px 36px}
+#portfolio .pitch h1{font-size:clamp(36px,3.45vw,48px);max-width:100%;line-height:1.08;text-wrap:balance;margin:22px 0 16px;letter-spacing:-.05em}
+#portfolio .pitch p{color:#c4cce2;font-size:16px;max-width:335px;line-height:1.52;margin:0}
+#portfolio .heroAction{padding:32px 36px 32px 20px}
+#portfolio .heroAction .spread{gap:8px}
+#portfolio #wFiat{font-size:14px;min-height:36px;padding-block:7px;background-color:#171932}
+#portfolio #wForm{display:grid;grid-template-columns:1fr;gap:0;margin:12px 0 0;min-width:0}
+.addressInput{display:flex;align-items:center;height:54px;border-radius:13px;background:#090e1ed6;padding:0 6px 0 16px;gap:12px;border:1px solid #49506d;transition:border-color .18s}
+.addressInput:focus-within{border-color:var(--lav);box-shadow:0 0 0 3px #aa91ff19}
+.addressInput i{flex:none;width:19px;height:16px;background:linear-gradient(155deg,#75ffcb,#9f6aff);clip-path:polygon(0 23%,20% 0,100% 0,80% 23%,0 23%,0 38%,80% 38%,100% 61%,0 61%,0 77%,100% 77%,80% 100%,0 100%,20% 77%,0 77%,0 61%,20% 61%,0 38%)}
+#portfolio .heroAction #wForm #wKey{min-width:0;flex:1 1 0;width:0;padding:0;border:0;outline:none;background:none;font-size:16px;color:white;height:100%;box-shadow:none}
+#portfolio .heroAction #wForm #pasteKey{flex:none;display:grid;place-items:center;color:var(--lav);width:38px;height:38px;min-height:38px;padding:0;background:none;border:0}
+#portfolio #safeKey{font-size:13px;line-height:1.4;margin:10px 0 18px;color:#b7c0d7}
+#portfolio #safeKey:before{content:'✓';color:var(--mint);margin-right:6px}
+#portfolio .heroAction #wForm #wRead{min-height:48px;color:#19142d;background:var(--lav);border:0;font-size:16px;border-radius:12px}
+#portfolio .heroAction #wForm #wDemo{margin-top:6px;background:none;border:0;color:#e0dbff;font-size:14px;min-height:40px}
+#portfolio #wRead:hover,#sampleStrip button:hover{filter:brightness(1.08)}
+#sampleStrip{display:grid;grid-template-columns:auto auto minmax(180px,1fr) auto;align-items:center;gap:26px;background:linear-gradient(106deg,#162334,#12182a 52%,#181a31);border-radius:20px;margin:18px 0 0;padding:28px 36px}
+#sampleStrip .exampleTitle{display:grid;gap:3px}
+#sampleStrip .exampleTitle b{font-size:23px;letter-spacing:-.04em;color:var(--ink)}
+#portfolio #exampleTag{color:#9de6d4;font-weight:600;font-size:11px;letter-spacing:.12em}
+#portfolio #exampleCoins{font-size:14px}
+#exampleStory{padding:0 18px 0 30px;border-left:1px solid var(--line);font-size:16px;line-height:1.55;color:#cdd6ed;text-wrap:pretty}
+#portfolio #exampleOpen,#portfolio .modelBalance{font-size:15px;background:#bca5ff12;color:#d2c6ff;border:1px solid #cbb2ff42;padding:13px 16px;min-height:46px}
+#portfolio #privacy{padding:16px 4px;background:none;border:0}
+#portfolio #privacy summary{padding:0;border:0;display:block}
+#portfolio #privacy summary::marker,summary::marker{content:''}
+summary::-webkit-details-marker{display:none}
+#portfolio.hasReport .heroGrid{min-height:148px;grid-template-columns:40% 18% 42%}
+#portfolio.hasReport .pitch{padding-block:22px}
+#portfolio.hasReport .pitch h1{margin:12px 0 0;font-size:34px}
+#portfolio.hasReport .lunar{width:55%;left:14%}
+#portfolio.hasReport .heroAction{display:flex;flex-direction:row-reverse;align-items:center;gap:10px}
+#activeWallet{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:6px}
+#portfolio #activeWallet button{font-size:13px;border:0;padding:9px 11px;color:#d8dbf4;min-height:38px;background:#252942}
+#portfolio #activeWallet .ownerId{color:var(--mint);background:none}
+#portfolio #activeWallet .renew{font-size:20px;line-height:1}
+#portfolio #wContent:not(:empty){padding:4px 0 24px}
+#portfolio #wContent>.wbar{margin:8px 0 6px;gap:8px}
+#portfolio #wContent>.wbar button{font-size:14px;min-height:38px}
+#portfolio .walletTabs{margin-block:8px;border-bottom:1px solid var(--line)}
+#portfolio .walletTabs button{min-height:44px;font-size:15px}
+#portfolio .diagnosis{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 32px;border:0;padding:32px;margin-block:18px}
+#portfolio .diagnosis .scoreBlock{grid-column:1;grid-row:1;flex-direction:row;text-align:left;gap:22px}
+#portfolio .diagnosis .answer{grid-column:2;grid-row:1}
+#portfolio .answer .proceeds{font-size:clamp(32px,3vw,42px);line-height:1.22;letter-spacing:-.05em;overflow-wrap:anywhere}
+#portfolio .answer p{margin:6px 0 0;font-size:15px}
+#portfolio .meter{position:relative;isolation:isolate;flex:none;box-shadow:0 0 28px #89deed15}
+#portfolio .meter:after{content:'';position:absolute;inset:25% -12%;border:1px solid #ac9dff80;transform:rotate(-34deg);border-radius:50%;z-index:-1;mask-image:linear-gradient(to right,black 10%,transparent 32% 68%,black 90%)}
+#portfolio .scoreBlock .meter{width:124px}
+#portfolio .scoreBlock .meter strong{font-size:37px}
+#portfolio .scoreBlock b{font-size:23px}
+#portfolio .scoreBlock small{max-width:none;font-size:14px}
+#portfolio .scoreBlock .tier{margin-block:3px}
+#portfolio .insight{border:0;background:#090e1c63;padding:18px 20px}
+#portfolio .insight p{font-size:16px;margin-bottom:0}
+#portfolio .facts{border:0;padding:0;gap:18px;grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}
+#portfolio .facts>div{display:grid;gap:4px}
+#portfolio .facts b{font-size:20px}
+#portfolio .facts small{font-size:13px}
+#portfolio .negative{color:#ffafaf}
+#portfolio .holdings23,#portfolio .assetPane,#portfolio .historyPane{margin:18px 0;background:#111728;border-radius:20px;padding:24px 28px}
+#portfolio .holdings23 h3{margin:0;font-size:18px}
+#portfolio .holdings23 .spread strong{font-size:24px;letter-spacing:-.04em}
+#portfolio .holdings23 p{margin:6px 0 14px}
+#portfolio .balanceRow{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0}
+#portfolio .balanceRow:hover{background:#ffffff05}
+#portfolio .balanceRow span{overflow-wrap:anywhere;min-width:0}
+#portfolio .balanceRow span:last-child{text-align:right}
+#portfolio .balanceRow b{font-size:17px;color:#f2f5ff}
+#portfolio .balanceRow small{display:block;margin-top:3px;color:var(--soft);font-weight:400;font-size:14px}
+#portfolio .balanceRow span:last-child small{color:#bfb1ff}
+#portfolio .allAssets{width:100%;margin-top:6px;background:#242942;color:var(--lav);border:0;min-height:44px}
+#portfolio .highlights{margin-block:18px;display:flex;gap:10px}
+#portfolio .highlights button:not(.warnLink){margin:0;font-size:14px;min-height:42px}
+#portfolio .highlights>button:nth-last-child(2):not(.warnLink){background:#242942;color:#efeaff}
+#portfolio .highlights p{margin:0}
+#portfolio .assetPane .positions{max-height:430px}
+#portfolio .assetPane .wbox,#portfolio .historyPane>.hx{border:0;padding:4px;background:none}
+#portfolio .modelBalance{margin:10px 0}
+#portfolio .hx summary,#alertBody summary{display:block}
+#portfolio .loadingReport{grid-column:1/-1;display:grid;gap:14px}
+.loadingReport i{height:26px;border-radius:12px;background:linear-gradient(100deg,#323952,#474769,#323952);background-size:200% 100%}
+.loadingReport i:last-child{width:65%}
+@media(prefers-reduced-motion:no-preference){
+ .orbit{animation:floatOrbit 15s ease-in-out infinite alternate}
+ .loadingReport i{animation:shiftLight 1.3s ease-in-out infinite alternate}
+ @keyframes floatOrbit{from{transform:rotate(-36deg)}to{transform:rotate(-28deg)}}
+ @keyframes shiftLight{to{background-position:100% 0}}
+}
+#scanView .heroAction .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px}
+#scanView .heroAction .tabs button,#scanView .heroAction .tabs #demo{grid-column:auto;min-height:44px;padding:6px;font-size:14px;white-space:normal}
+#tradeArea .asset{display:grid;grid-template-columns:repeat(auto-fit,minmax(58px,1fr));gap:6px}
+#tradeArea .asset button{min-height:44px;padding:5px}
+#tradeArea #findToken{width:100%;margin-top:8px;min-height:44px}
+#alertBody .noAlerts{padding:20px 0}
+#alertBody .noAlerts b{color:var(--mint);font-size:18px}
+#providerList button{gap:12px;justify-content:flex-start}
+#providerList small{margin-left:auto}
+.walletLogo{display:grid;place-items:center;position:relative;width:32px;height:32px;border-radius:10px;color:#19172d;background:#bbaaff}
+.walletLogo img{position:absolute;inset:0;width:100%;height:100%;border-radius:10px}
+[data-name="Backpack"] .walletLogo{background:#ff625e}
+[data-name="Solflare"] .walletLogo{background:#ffbd54}
+footer #help,footer #backMarket,footer #methodLink{font-size:14px;padding:8px 0;margin:0 18px 0 0;background:none;border:0;color:var(--lav);float:none}
+footer .footlogo{font-size:13px;letter-spacing:.12em}
+#walkthrough{display:inline-block;margin:8px 0 16px;color:#cbbcff}
+@media(min-width:801px) and (max-width:1080px){
+ #portfolio .pitch{padding:24px 0 24px 24px}
+ #portfolio .heroGrid{grid-template-columns:35% 21% 44%}
+ #portfolio .heroAction{padding:22px}
+ #portfolio.hasReport .heroGrid{grid-template-columns:36% 13% 51%}
+ #portfolio.hasReport .lunar{width:80%;left:10%}
+ #sampleStrip{gap:16px;padding:24px}
+ #exampleStory{padding:0 10px 0 16px;font-size:15px}
+ #portfolio #exampleOpen{font-size:14px;padding:10px}
+ #portfolio .scoreBlock .meter{width:98px}
+}
+@media(max-width:850px){
+ nav .row:last-child{margin-left:auto}
+ nav strong,nav strong span{display:inline}
+ nav #tabsNav button,nav #tabsNav button:last-child{font-size:12px;white-space:nowrap}
+}
+@media(max-width:800px){
+ #portfolio .heroGrid,#portfolio.hasReport .heroGrid{min-height:0;grid-template-columns:minmax(0,1fr)}
+ #portfolio .pitch{padding:24px 20px 0}
+ #portfolio .pitch h1{font-size:clamp(28px,7.6vw,32px);max-width:64%;margin:14px 0 12px;line-height:1.07;text-wrap:pretty}
+ #portfolio .pitch p{font-size:15px;line-height:1.44;max-width:none}
+ #portfolio .heroAction{border:0;padding:16px 20px 12px}
+ #portfolio .heroAction b{font-size:15px}
+ #portfolio .heroGrid .satellite{width:34%;top:17px;right:1%;height:126px}
+ #portfolio .lunar{width:80%;max-width:128px}
+ #portfolio #wForm{margin-top:8px}
+ #portfolio .heroAction #wForm #wDemo{margin-top:4px}
+ #portfolio #safeKey{margin:8px 0 14px}
+ #sampleStrip{grid-template-columns:auto 1fr;gap:12px 20px;padding:20px;margin-top:14px}
+ #portfolio #sampleStrip .meter{width:82px;margin-left:3px}
+ #sampleStrip .exampleTitle b{font-size:21px}
+ #exampleStory{grid-column:1/-1;border:none;padding:0;font-size:15px}
+ #portfolio #exampleOpen{grid-column:1/-1;font-size:14px;min-height:40px;padding:8px 0;border:0;background:none;text-align:left}
+ #portfolio.hasReport .pitch{padding:18px 18px 10px}
+ #portfolio.hasReport .pitch h1{font-size:26px;margin-top:8px;max-width:72%}
+ #portfolio.hasReport .heroGrid .satellite{height:96px;top:0}
+ #portfolio.hasReport .lunar{width:70%;left:10%}
+ #portfolio.hasReport .heroAction{padding:4px 14px 15px;justify-content:space-between}
+ #activeWallet{justify-content:flex-start;gap:4px}
+ #portfolio #activeWallet button{font-size:12px;padding:6px 8px}
+ #portfolio #activeWallet .ownerId{padding-left:0}
+ #portfolio .diagnosis{display:flex;flex-direction:column;gap:16px;align-items:stretch;padding:20px;margin:12px 0}
+ #portfolio .diagnosis .scoreBlock{order:-1;margin:0;gap:20px}
+ #portfolio .scoreBlock .meter{width:94px;margin-left:4px}
+ #portfolio .scoreBlock .meter strong{font-size:30px}
+ #portfolio .scoreBlock b{font-size:21px}
+ #portfolio .insight{padding:14px 16px}
+ #portfolio .insight p{font-size:15px}
+ #portfolio .facts{grid-template-columns:1fr 1fr;gap:14px}
+ #portfolio .facts b{font-size:17px}
+ #portfolio .facts>div:last-child:nth-child(odd){grid-column:auto}
+ #portfolio .holdings23,#portfolio .assetPane,#portfolio .historyPane{padding:18px 16px}
+ #portfolio .holdings23 .spread strong{font-size:21px}
+ #portfolio .highlights{padding:0 4px}
+ footer #help,footer #backMarket,footer #methodLink{font-size:13px;margin-right:12px}
+}
+@media(max-width:390px){
+ nav strong,nav strong span{display:block}
+ #portfolio .pitch,#portfolio .heroAction{padding-inline:16px}
+ #portfolio .heroAction #wForm #wKey{font-size:15px}
+ #portfolio .diagnosis{padding:16px}
+ #portfolio .heroGrid .satellite{top:24px}
+}
+#portfolio .quickBalances .spread{flex-wrap:wrap}
+#portfolio .quickBalances strong{overflow-wrap:anywhere;min-width:0}
+#portfolio .quickBalances .balanceRow{padding:9px 0}
+@media(min-width:801px){
+ #portfolio:not(.hasReport) .lunar{width:87%;left:3%}
+ #portfolio:not(.hasReport) .pitch p{max-width:94%}
+ #portfolio .quickBalances{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px}
+ #portfolio .quickBalances .spread,#portfolio .quickBalances>p,#portfolio .quickBalances .allAssets{grid-column:1/-1}
+}
+#portfolio .scope26{margin:14px 0 0;padding-top:12px;border-top:1px solid #ffffff24;display:grid;gap:5px;font-size:14px;color:#adebdc;overflow-wrap:anywhere}
+#portfolio .scope26 small{font-size:13px;line-height:1.45;color:#bec7df;letter-spacing:0;text-transform:none}
+#portfolio .scope26 .wwarn{color:#ffe1a9}
+#portfolio #safeKey{line-height:1.45}
+/* Keep the artwork inside the rounded hero, independent of the report panel. */
+#homeView #portfolio{overflow:visible;background:transparent;min-width:0}
+#portfolio #wContent:empty,#portfolio #wStatus:empty{display:none}
+#portfolio #wContent:not(:empty){border:1px solid var(--line);border-radius:20px;background:#101523;margin-top:16px;padding:clamp(12px,2vw,24px);min-width:0}
+#portfolio #privacy{margin-top:14px;padding:0 18px;background:#101523;border:1px solid var(--line);border-radius:16px}
+#portfolio #privacy[open]{padding-bottom:16px}
+#portfolio .heroGrid>*,#portfolio #wForm>*,#sampleStrip>*{min-width:0}
+#portfolio .heroGrid,#heroGrid,.heroGrid{height:auto;max-height:none;column-gap:0}
+#portfolio .heroAction>.spread{flex-wrap:wrap}
+#portfolio .heroAction #wForm{grid-template-columns:minmax(0,1fr)}
+#portfolio #activeWallet .ownerId{min-width:0;overflow-wrap:anywhere}
+#portfolio #wForm button{white-space:normal}
+@media(min-width:801px){
+ #portfolio:not(.hasReport) .lunar{width:78%;left:11%;top:50%}
+ #portfolio:not(.hasReport) .pitch h1{font-size:clamp(33px,3.35vw,43px);padding-right:8px}
+ #portfolio.hasReport .heroGrid{grid-template-columns:35% 15% 50%;min-height:164px}
+ #portfolio.hasReport .lunar{max-width:107px;left:17%;width:66%;top:50%}
+ #portfolio.hasReport #activeWallet{flex:1}
+ #portfolio.hasReport .heroAction{padding-inline:4px 22px}
+ #portfolio .pitch .cg-signature{flex-wrap:wrap;max-width:100%}
+}
+@media(min-width:801px) and (max-width:1100px){
+ #portfolio.hasReport #activeWallet .ownerId{flex-basis:100%;text-align:right}
+ #portfolio .pitch .cg-signature{align-items:flex-start;flex-direction:column}
+ #portfolio .heroAction #wForm #wKey{font-size:14px}
+ #portfolio .addressInput{gap:6px;padding-left:10px}
+ #portfolio .addressInput i{display:none}
+}
+@media(max-width:800px){
+ #portfolio .heroGrid .satellite{pointer-events:none}
+ #portfolio .pitch .cg-signature{max-width:66%;white-space:normal;flex-direction:column;align-items:flex-start}
+ #portfolio .pitch .cg-signature img{max-width:100%;height:auto}
+ #portfolio.hasReport .pitch h1{max-width:66%}
+ #portfolio #activeWallet{flex:1 1 185px}
+ #portfolio.hasReport #activeWallet .ownerId{flex-basis:100%;text-align:left}
+ #portfolio #wContent:not(:empty){padding:14px 10px}
+ #portfolio #wContent .walletTabs{display:flex;flex-wrap:wrap}
+ #portfolio #wContent .walletTabs button{padding-inline:6px;flex:1}
+ #portfolio #sampleStrip{grid-template-columns:auto minmax(0,1fr)}
+}
+@media(max-width:440px){
+ #portfolio .addressInput i{display:none}
+ #portfolio .addressInput{gap:4px;padding-left:10px}
+ #portfolio .heroAction #wForm #wKey{font-size:16px}
+ #portfolio #wContent .diagnosis{padding:14px 12px}
+ #portfolio #sampleStrip{gap:12px;padding:16px}
+ #portfolio #sampleStrip .exampleTitle b{font-size:19px}
+}

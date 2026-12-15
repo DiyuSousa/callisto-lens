@@ -1,0 +1,77 @@
+:root{--ink:#0c2f32;--sea:#0e705e;--mint:#8ff4cb;--edge:#dce7e3}
+body{background:#f2f6f5;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased}
+nav{height:72px;border:0}nav strong{font-size:25px}nav .mark{background:#073c37}nav .tag{display:none}
+nav button{background:transparent;border-color:#cbdad6}nav .row{gap:8px}
+#jump{display:none}
+#world{background:#092e32;color:white;border:0;padding:0;border-radius:24px;overflow:hidden;position:relative;margin:4px 0 18px;box-shadow:0 10px 30px #0c35300b}
+:is(#heroGrid,.heroGrid){display:grid;grid-template-columns:.93fr 1.07fr;background:radial-gradient(ellipse at 95% 90%,#135950 0,transparent 65%),linear-gradient(115deg,#092d32,#0a383b)}
+:is(#pitch,.pitch){padding:32px 10px 28px 34px;align-self:center}
+:is(#pitch,.pitch) h1{font-size:clamp(36px,4.1vw,54px);letter-spacing:-2.2px;font-weight:680;line-height:1.06;text-wrap:balance;max-width:480px;margin:14px 0}
+:is(#pitch,.pitch) p{max-width:425px;color:#bbd5d2;font-size:15px;line-height:1.48}
+:is(#pitch,.pitch) .over{color:#8bf1ca;font-size:11px;letter-spacing:2px;font-weight:700;display:flex;align-items:center;gap:8px}
+.over i{width:17px;height:13px;transform:skew(-23deg);background:linear-gradient(#a990ff 26%,transparent 26% 37%,#6bd4ee 37% 63%,transparent 63% 74%,#55efb3 74%)}
+#startSol{margin-top:20px;background:var(--mint);border:0;color:#073b33;font-size:14px;padding:14px 19px}
+#startSol:hover{background:#c5ffe7}
+#chartSide{padding:26px 32px 20px 15px;min-width:0}
+#world button.range{padding:6px 9px;border:0;background:transparent;color:#b2ceca;font-size:12px;white-space:nowrap}
+#world button.range.active{background:#d7fff31c;color:#b6ffde}
+#world .spread{flex-wrap:wrap;gap:8px}
+#world .row{gap:3px;flex-wrap:wrap}
+#featuredName{font-size:16px;letter-spacing:0;overflow-wrap:anywhere}
+#featuredPrice{font-size:clamp(25px,2.8vw,35px);letter-spacing:-1px;font-weight:620;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#featuredChange{font-size:13px;font-weight:550;padding-left:6px}
+#featuredPriceLine{display:flex;gap:5px;align-items:baseline;flex-wrap:wrap;margin:6px 0}
+#trace{height:149px;position:relative;touch-action:pan-y;outline-offset:4px}
+#trace svg{height:100%;width:100%;display:block;overflow:visible}
+#trace small{color:#c0d5cf;padding:45px 0;display:block}
+#hoverRead,#chartSource{font-size:12px;color:#acd0c8;line-height:1.45}
+#hoverRead{color:#eefffb;min-height:18px;padding-top:7px}
+#chartSource a{color:#d8fff0}
+#pulse{display:grid;grid-template-columns:repeat(4,1fr);padding:18px 12px;background:#07272c;border-top:1px solid #bad8d624}
+#pulse>div{padding:0 20px;border-right:1px solid #ffffff1f;min-width:0}
+#pulse>div:last-child{border:0}
+#pulse small{display:block;color:#b4d1ce;font-size:12px;margin-bottom:6px}
+#pulse b{font-size:16px;font-variant-numeric:tabular-nums;font-weight:550;overflow-wrap:anywhere}
+#world .down{color:#ffb69f}#world .up{color:#8ff4cb}
+#radar{border-radius:19px;box-shadow:0 4px 14px #153b3605}
+#radar .tools{border:0;padding-top:0;background:white}
+#radar #list{max-height:440px}
+#radar #list .coin{min-height:56px}
+#radar #list .hd{min-height:38px}
+#radar .coin.picked{box-shadow:inset 4px 0 #11997b}
+#radar>div:nth-child(3){padding-top:0;padding-bottom:12px}
+#radar #tick{padding:5px 9px;font-size:12px}
+#radar h2{letter-spacing:-.85px}
+#focus{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:14px}
+#focus>div{padding:14px;border:1px solid #d8e6e2;background:#fff;border-radius:12px;min-width:0;overflow-wrap:anywhere}
+#focus b{display:block;font-size:19px;letter-spacing:-.4px;margin:4px 0}
+#simulation{margin:0 0 18px;padding:22px 25px;border-radius:20px}
+#simulation .spread{flex-wrap:wrap}
+#simulation p{font-size:13px;max-width:900px}
+#simulation .inputs{margin:16px 0;display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap}
+#simulation label{margin:0 0 7px}
+#simulation .inputs>div{flex:1;min-width:120px}
+#simulation .inputs input,#simulation select,#simulation button{height:43px}
+#simulation .inputs button{background:#126756;color:white}
+#venues{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#venues>div{padding:16px;border-radius:15px;background:#f3f7f6;min-width:0;overflow-wrap:anywhere}
+#venues .value{font-size:27px;margin:9px 0;letter-spacing:-.8px;font-weight:620}
+#venues h3{margin:0;font-size:16px}
+#venues small{display:block;color:#526969;line-height:1.6}
+#venues .best{border:1px solid #79b6a9;background:#ecf8f3}
+#simulation summary{color:#0e6957;font-size:14px;font-weight:600;cursor:pointer;margin:12px 0}
+#simulation .hint{margin-top:14px}
+#simulation .bad{color:#914420}
+#tabsNav{gap:3px}
+#tabsNav button{border:0;padding:10px 14px;color:#46645f;white-space:nowrap}
+#tabsNav button:last-child{background:#e0ede8;color:#105843}
+#desk:empty{display:none}
+#desk .pickMore{margin-top:10px;gap:7px;display:flex;flex-wrap:wrap}
+#tradeArea{scroll-margin-top:12px}
+header{scroll-margin-top:12px}
+@media(max-width:900px){:is(#heroGrid,.heroGrid){grid-template-columns:1fr 1fr}:is(#pitch,.pitch){padding:24px 12px 25px 22px}#chartSide{padding:22px 22px 15px 0}#pulse>div{padding:0 10px}#tabsNav button{font-size:12px;padding:8px}:is(#pitch,.pitch) p{font-size:14px}#trace{height:135px}}
+@media(max-width:800px){nav{height:auto;flex-wrap:wrap;gap:10px;padding:13px 0}#tabsNav{order:3;width:100%;justify-content:space-around}#tabsNav button{flex:1}:is(#heroGrid,.heroGrid){grid-template-columns:1fr}:is(#pitch,.pitch){padding:21px 20px 8px}:is(#pitch,.pitch) h1{font-size:34px;letter-spacing:-1.4px;margin:10px 0}#startSol{margin-top:14px;padding:11px 14px}#chartSide{padding:16px 20px}#trace{height:115px}#pulse{grid-template-columns:1fr 1fr;row-gap:17px;padding:14px 9px}#pulse>div:nth-child(2){border-right:0}#pulse b{font-size:14px}#venues,#focus{grid-template-columns:1fr}#simulation{padding:18px}#simulation .inputs button{width:100%}#radar #list{max-height:366px}#radar>div:nth-child(3){padding:6px 12px 10px}nav strong{font-size:21px}#world{border-radius:18px}#chartSource{font-size:11px}}
+#toExchange{background:transparent;color:#ecfffa;border-color:#6e9993;margin:8px 0 0 3px;padding:13px 12px}
+#toExchange:hover{border-color:#9bffde}
+#simulation{scroll-margin-top:12px}
+@media(max-width:520px){#toExchange,#startSol{font-size:12px;padding:11px 9px}}
