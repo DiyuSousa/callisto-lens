@@ -1,0 +1,33 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm')
+const context={atob,btoa,Uint8Array,TextEncoder,crypto:require('node:crypto').webcrypto}
+vm.createContext(context)
+const load=name=>fs.readFileSync('dist/'+name+'.js','utf8')
+vm.runInContext(load('model')+'\n'+load('address')+'\n'+load('app').split('const sample')[0]+'\n;'+load('wallet').split("$('pasteKey').onclick")[0]+
+ 'Object.assign(globalThis,{unpackHoldings,collect,coins,units,alerted,unsignedMessage,encodeKey,decodeKey,spl,ext,mintOK})})()',context)
+const {unpackHoldings,collect,coins,units,alerted,unsignedMessage,encodeKey,decodeKey,spl,ext,mintOK}=context
+assert(mintOK(spl)&&mintOK(ext))
+const owner=coins.JUP
+const token=(raw,state='initialized',who=owner)=>({pubkey:coins.SOL,account:{data:{parsed:{info:{mint:coins.USDC,owner:who,state,tokenAmount:{amount:raw,decimals:6}}}}}})
+const rows=collect(owner,[{value:0},{value:[token('0'),token('15','frozen'),token('9','initialized',coins.SOL)]},{value:[token('18446744073709551615')]}])
+assert.equal(rows.length,2)
+assert.equal(rows[0].frozen,true)
+assert.equal(units(rows[0],25),3n)
+assert.equal(units(rows[1],50),9223372036854775807n)
+assert.equal(units({raw:1n},25),0n)
+assert.equal(alerted({pool:{start:100,depth:90}}),true)
+assert.equal(alerted({pool:{start:100,depth:90.01}}),false)
+const b=Buffer.alloc(180)
+b[0]=1;b[65]=128;b[66]=1;b[69]=1;b.set(decodeKey(owner),70)
+assert.equal(unsignedMessage(b.toString('base64'),owner),b.subarray(65).toString('base64'))
+assert.throws(()=>unsignedMessage(b.toString('base64'),coins.SOL))
+b[1]=1
+assert.throws(()=>unsignedMessage(b.toString('base64'),owner))
+assert(!/sendTransaction|sendRawTransaction|signTransaction/.test(load('wallet')))
+console.log('Wallet checks passed')
+const raw=(account,amount,programId)=>({account,amount,programId,decimals:6})
+const index=unpackHoldings({amount:'900',tokens:{[coins.JUP]:[raw(coins.USDC,'0',spl),raw(coins.SOL,'18446744073709551615',ext),raw(coins.SOL,'18446744073709551615',ext),raw('bad','22',spl)]}})
+assert.equal(index.invalid,1)
+assert.equal(index.accounts.length,1)
+assert.equal(index.accounts[0].amount,'18446744073709551615')
+assert.throws(()=>unpackHoldings({error:'no response'}))
+console.log('Holdings validation passed')
